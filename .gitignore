@@ -27,3 +27,6 @@ data/processed/*
 Thumbs.db
 .vscode/
 .idea/
+
+# Project files
+scripts/
